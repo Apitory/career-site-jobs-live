@@ -58,7 +58,7 @@ Pay per result: **$3.00 per 1,000 jobs** ($0.003 per record), plus a minimal Act
 
 **[Career Site Jobs — Live ATS API — Apify Store](https://apify.com/apitory/career-site-jobs-live)**
 
-Support: apitoryhq@gmail.com.
+Support: support@apitory.com.
 
 ---
 
